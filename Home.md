@@ -9,6 +9,21 @@ sudo apt-get install ros-indigo-moveit-full ros-indigo-sbpl ros-indigo-humanoid-
 
 Download humanoid-navigation package in the catkin workspace from [this location](https://github.com/ninja777/humanoid_navigation).
 
+Clone this repo in your workspace. Assuming ~/indigo_ws is the workspace, replace it with appropriate directory.
+```bash
+cd ~/indigo_ws/src
+
+# clone humanoid-navigation repo
+git clone https://github.com/ninja777/humanoid_navigation.git
+
+# clone tough repo
+git clone https://github.com/WPI-Humanoid-Robotics-Lab/tough.git
+
+# build the code
+cd ..
+catkin_make
+```
+
 ## Directory Structure
 
 ### tough_bringup
