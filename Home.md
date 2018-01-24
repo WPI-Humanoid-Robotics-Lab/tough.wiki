@@ -28,3 +28,65 @@ Download humanoid-navigation package in the catkin workspace from [this location
 
 ### tough_perception
  Code developed during DARPA Robotics Challenge by the [WPI-CMU team](http://drc.wpi.edu/) for perception was used as baseline for development of this package. It provides images and pointcloud from multisense sensor. Utilities included in this package are laser assembler, walkway filter, robot filter, and a periodic snapshotter of pointcloud.    
+
+## Controller Example
+In this example we will write a node to move chest based on user input. To start, let's include the header file for ChestControllerInterface.
+```cpp
+#include <tough_controller_interface/chest_control_interface.h>
+```
+Now that we have access to the functions to control chest, we should initialize a ChestControllerInterface object in a ros node to call those functions. This needs ros::NodeHandle as a constructor argument.
+```cpp
+#include <tough_controller_interface/chest_control_interface.h>
+
+int main(int argc, char **argv)
+{
+    // Initialize a ros node
+    ros::init(argc, argv, "test_node");
+    ros::NodeHandle nh;
+
+    // Create an object of ChestControlInterface
+    ChestControlInterface chestTraj(nh);
+```
+Assuming that the user will input roll, pitch, and yaw as arguments to the node, we can parse these arguments and call the controlChest function. 
+```cpp
+float roll = std::atof(argv[1]);
+float pitch = std::atof(argv[2]);
+float yaw = std::atof(argv[3]);
+
+// change the chest orientation. This is a non-blocking call.
+chestTraj.controlChest(roll, pitch, yaw);
+```
+
+Putting it all together, we have the following code that takes roll, pitch, and yaw as arguments and move the robot chest to the specified orientation. 
+
+```cpp
+#include <tough_controller_interface/chest_control_interface.h>
+
+int main(int argc, char **argv)
+{
+    // Initialize a ros node
+    ros::init(argc, argv, "test_node");
+    ros::NodeHandle nh;
+
+    // Create an object of ChestControlInterface
+    ChestControlInterface chestTraj(nh);
+
+    if(argc == 4) {
+        float roll = std::atof(argv[1]);
+        float pitch = std::atof(argv[2]);
+        float yaw = std::atof(argv[3]);
+
+        // change the chest orientation. This is a non-blocking call.
+        chestTraj.controlChest(roll, pitch, yaw);
+
+        // wait for the robot to move
+        ros::Duration(2).sleep();
+        ROS_INFO("Motion finished");
+    }
+    else {
+        ROS_ERROR("Usage: %s roll pitch yaw \n all values in degrees", argv[0]);
+    }
+
+    return 0;
+}
+```
