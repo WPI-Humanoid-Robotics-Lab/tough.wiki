@@ -53,7 +53,8 @@ catkin_make
 ### tough_perception
  Code developed during DARPA Robotics Challenge by the [WPI-CMU team](http://drc.wpi.edu/) for perception was used as baseline for development of this package. It provides images and pointcloud from multisense sensor. Utilities included in this package are laser assembler, walkway filter, robot filter, and a periodic snapshotter of pointcloud.    
 
-## Controller Example
+## Examples
+#### Sending chest trajectory to the robot
 In this example we will write a node to move chest based such that it's roll=0, pitch=10, and yaw=30 degrees in 5 seconds. To start, let's include the header file for ChestControllerInterface.
 ```cpp
 #include <tough_controller_interface/chest_control_interface.h>
