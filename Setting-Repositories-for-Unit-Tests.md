@@ -23,8 +23,8 @@ Create a `file-name-test.cpp` file in the `test` folder. `file-name` should be t
 Find examples on how to write unit tests.
 
 **Step 3**: Configure CMakeLists.txt
-Add these to the existing CMake
 
+Add these to the CMakeLists.txt
 ```bash
 find_package(GTest REQUIRED)
 include_directories(${GTEST_INCLUDE_DIRS})
@@ -34,11 +34,20 @@ target_link_libraries(test_pelvis_height ${catkin_LIBRARIES})
 ```
 
 **Step 4**: Configure package.xml
+
+Add these to package.xml file.
 ```bash
 <build_depend>gtest</build_depend>
 <run_depend>gtest</run_depend>
 ```
 
+**Step 5**: Running Unit Tests
 
+```bash
+catkin_make
+catkin_make tests
+roscore # if it is not running already
+rosrun tough_controller_interface test_pelvis_height
+```
 
  
