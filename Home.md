@@ -6,9 +6,9 @@ TOUGH library provides C++ API to humanoid robots supported by IHMC controllers.
 |:-----------------------:| ------------------|
 | 0.8.2                   | ihmc-0.8.2        | 
 | 0.9.x                   | 0.1a              | 
-| 0.10                    | ihmc_msg_upgrade* |  
+| 0.11                    | ihmc_msg_upgrade* |  
 
-*under development
+*under development. We are skipping 0.10 version of ihmc controllers more details [here](https://github.com/ihmcrobotics/ihmc-open-robotics-software/issues/133)
 
 ## Installation
 Install the dependencies
