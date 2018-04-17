@@ -118,4 +118,16 @@ We will start by including the header file of the Pelvis Interface, so that we c
 ```cpp
 #include <tough_controller_interface/pelvis_control_interface.h>
 ```
+Now that we have the ability to create a PelvisControlInterface object in our example and we have access to the methods that will actually move our robot, we should create the object. The constructor of the PelvisControlInterface requires a parameter: a NodeHandle object. Therefore, we must declare a NodeHandle, and then initialize, like so:
+
+```cpp
+int main(int argc, char **argv)
+{
+    // Initialize a ros node
+    ros::init(argc, argv, "test_node");
+    ros::NodeHandle nh;
+
+    // Create an object of PelvisControlInterface - used for actually altering the height of the robot
+    PelvisControlInterface pelvisInt(nh);
+```
 
