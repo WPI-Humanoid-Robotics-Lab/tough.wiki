@@ -130,4 +130,37 @@ int main(int argc, char **argv)
     // Create an object of PelvisControlInterface - used for actually altering the height of the robot
     PelvisControlInterface pelvisInt(nh);
 ```
+Now, once we have created the Interface object, we can change the height of the pelvis to 1.05 meters. The robot starts off at around 0.90 meters for pelvis height.
+
+```cpp
+    float height = 1.05;
+
+    // change the pelvis height. This is a non-blocking call.
+    pelvisInt.controlPelvisHeight(height);
+```
+Once all of that code is put together, the final program should like the following:
+
+```cpp
+#include <tough_controller_interface/pelvis_control_interface.h>
+
+int main(int argc, char **argv)
+{
+    // Initialize a ros node
+    ros::init(argc, argv, "test_node");
+    ros::NodeHandle nh;
+
+    // Create an object of PelvisControlInterface - used for actually altering the height of the robot
+    PelvisControlInterface pelvisInt(nh);
+    std::cout << pelvisInt.getPelvisHeight() << std::endl;
+    float height = 1.05;
+
+    // change the pelvis height. This is a non-blocking call.
+    pelvisInt.controlPelvisHeight(height);
+
+    // wait for the robot to move
+    ros::Duration(2).sleep();
+    ROS_INFO("Motion finished");
+    return 0;
+}
+```
 
