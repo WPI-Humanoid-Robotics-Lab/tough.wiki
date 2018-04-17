@@ -110,3 +110,12 @@ int main(int argc, char **argv)
     return 0;
 }
 ```
+#### Sending Specified Height to Pelvis 
+In this example, we will write an example node that makes the robot's pelvis height change to its maximum height, 1.05 meters above the left foot frame.
+
+We will start by including the header file of the Pelvis Interface, so that we can build Pelvis Control Interface objects.
+
+```cpp
+#include <tough_controller_interface/pelvis_control_interface.h>
+```
+
