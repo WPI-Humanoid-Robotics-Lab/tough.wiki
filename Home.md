@@ -12,7 +12,7 @@ TOUGH library provides C++ API to humanoid robots supported by IHMC controllers.
 
 ## Installation
 ### **NOTE:** This installation is for Ubuntu 14.04 and ROS 1 Indigo.
-For installing Tough 0.9 with Ubuntu 16.04 and ROS 1 Kinetic, use these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.9-Installation).
+For installing Tough 0.9 or 0.11 with Ubuntu 16.04 and ROS 1 Kinetic, start with these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.9-Installation).
 
 Install the dependencies
 ```
