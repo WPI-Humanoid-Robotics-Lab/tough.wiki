@@ -1,2 +1,2 @@
 ## This is the installation for Tough 0.11 on Ubuntu 1604 LTS with ROS Kinetic.
-### Make sure you have first installed Tough 0.9 from these instructions. Else, continue on.
+#### Make sure you have first installed Tough 0.9 from these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.9-and-part-of-0.11-Installation). Else, continue on.
