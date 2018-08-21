@@ -11,8 +11,9 @@ TOUGH library provides C++ API to humanoid robots supported by IHMC controllers.
 *under development. We are skipping 0.10 version of ihmc controllers more details [here](https://github.com/ihmcrobotics/ihmc-open-robotics-software/issues/133)
 
 ## Installation
-### This installation is for Ubuntu 14.04 and ROS 1 Indigo.
-For installing with Ubuntu 16.04 and ROS 1 Kinetic, use these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.9-Installation).
+### **NOTE:** This installation is for Ubuntu 14.04 and ROS 1 Indigo.
+For installing Tough 0.9 with Ubuntu 16.04 and ROS 1 Kinetic, use these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.9-Installation).
+
 Install the dependencies
 ```
 sudo apt-get install ros-indigo-moveit-full ros-indigo-sbpl ros-indigo-humanoid-nav-msgs ros-indigo-map-server ros-indigo-trac-ik* ros-indigo-multisense-ros ros-indigo-robot-self-filter ros-indigo-octomap ros-indigo-octomap-msgs ros-indigo-octomap-ros ros-indigo-gridmap-2d
