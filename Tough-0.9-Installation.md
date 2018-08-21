@@ -1,4 +1,4 @@
-These are the instructions for installing Tough on a laptop with Ubuntu 1604 LTS and ROS 1 Kinetic.
+### These are the instructions for installing Tough on a laptop with Ubuntu 16.04 LTS and ROS 1 Kinetic already installed.
 
 First, we need to do a bunch of apt-get installations.
 
@@ -36,14 +36,34 @@ Now we check the installation:
 ```
 javac -version
 ```
-Then we set environment variables.
+Then we set environment variables and the default java version.
 ```
 sudo apt install oracle-java8-set-default
 ```
-Now we start editing the ~/.bashrc file.
-First, we need to ...
+Now we start editing the `~/.bashrc` file.
+We need to make sure that the `~/.bashrc` has the `JAVA_HOME` variable set as well as the `IHMC_SOURCE_LOCATION` variable. Add these to the end of your `~/.bashrc`
+```
+export JAVA_HOME=/usr/lib/jvm/java-8-oracle
+export IHMC_SOURCE_LOCATION=~/ihmc-open-robotics-software
+```
+Now we start installing repositories in our catkin workspace. We are assuming that the catkin workspace `catkin_ws/`is located under the home directory `~/`.
 
+Start with these commands:
 ```
 # We start in the user's home directory.
 cd && git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc-open-robotics-software && cd ihmc-open-robotics-software/ && git checkout 0-9-support-16.04
+```
+Moving on to the Tough libraries.
+```
+cd ~/catkin_ws/src
+mkdir ihmc_repos && cd ihmc_repos
+git clone https://github.com/ninja777/ihmc-ros-control.git && cd ihmc-ros-control && git checkout 0-9-support-16.04
+cd ..
+
+git clone https://github.com/ihmcrobotics/ihmc_atlas_ros.git && cd ihmc_atlas_ros/ && git checkout 0.9.0
+cd ..
+
+git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc_ros_core.git && cd ihmc_ros_core && git checkout 0.9.2
+
+cd ~/catkin_ws/
 ```
