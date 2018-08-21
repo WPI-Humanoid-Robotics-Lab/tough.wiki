@@ -1,5 +1,7 @@
 ### These are the instructions for installing Tough on a laptop with Ubuntu 16.04 LTS and ROS 1 Kinetic already installed.
 
+#### If you want Tough 0.11, these are the same instructions to start, but we will be overriding these changes in the next set of instructions.
+
 We are assuming that the catkin workspace `catkin_ws/`is located under the home directory `~/`.
 
 First, we need to do a bunch of apt-get installations.
