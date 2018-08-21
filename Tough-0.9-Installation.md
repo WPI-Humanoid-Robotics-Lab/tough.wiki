@@ -1,5 +1,7 @@
 ### These are the instructions for installing Tough on a laptop with Ubuntu 16.04 LTS and ROS 1 Kinetic already installed.
 
+We are assuming that the catkin workspace `catkin_ws/`is located under the home directory `~/`.
+
 First, we need to do a bunch of apt-get installations.
 
 ```
@@ -46,14 +48,14 @@ We need to make sure that the `~/.bashrc` has the `JAVA_HOME` variable set as we
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 export IHMC_SOURCE_LOCATION=~/ihmc-open-robotics-software
 ```
-Now we start installing repositories in our catkin workspace. We are assuming that the catkin workspace `catkin_ws/`is located under the home directory `~/`.
+Now we start installing repositories in our catkin workspace. 
 
 Start with these commands:
 ```
 # We start in the user's home directory.
 cd && git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc-open-robotics-software && cd ihmc-open-robotics-software/ && git checkout 0-9-support-16.04
 ```
-Moving on to the Tough libraries.
+Moving on to the Tough library dependencies.
 ```
 cd ~/catkin_ws/src
 mkdir ihmc_repos && cd ihmc_repos
@@ -66,4 +68,17 @@ cd ..
 git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc_ros_core.git && cd ihmc_ros_core && git checkout 0.9.2
 
 cd ~/catkin_ws/
+```
+Now for the actual Tough repository.
+```
+cd ~/catkin_ws/src/ && git clone https://github.com/WPI-Humanoid-Robotics-Lab/tough.git && cd tough && git checkout kinetic-devel && cd ~/catkin_ws
+```
+And then we source to make sure everything is kosher.
+```
+source ~/.bashrc
+source devel/setup.bash
+```
+Now we run the script that compiles everything and runs the node that controls Tough.
+```
+roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 ```
