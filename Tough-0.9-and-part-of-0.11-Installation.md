@@ -40,6 +40,10 @@ Now we check the installation:
 ```
 javac -version
 ```
+You should get something like this:
+```
+javac 1.8.0_181
+```
 Then we set environment variables and the default java version.
 ```
 sudo apt install oracle-java8-set-default
