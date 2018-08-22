@@ -87,4 +87,8 @@ Now we run the script that compiles everything and runs the node that controls T
 ```
 roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 ```
+Now that we have installed and started Tough, we need to run the ROS launch file that actually controls the robot. Run this: #TODO
+```
+roslaunch tough_gui tough_gui.launch????????
+```
 Now we have installed Tough 0.9!! If you want to use Tough 0.11, continue on to these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.11-Installation).
