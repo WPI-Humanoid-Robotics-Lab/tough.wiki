@@ -7,7 +7,7 @@ cd ~/catkin_ws/src/tough/
 git checkout kinetic-0.11
 ```
 
-# TODO
+# TO FINISH LATER
 
 
 
