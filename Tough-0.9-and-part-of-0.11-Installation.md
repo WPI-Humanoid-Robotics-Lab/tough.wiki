@@ -54,13 +54,12 @@ We need to make sure that the `~/.bashrc` has the `JAVA_HOME` variable set as we
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 export IHMC_SOURCE_LOCATION=~/ihmc-open-robotics-software
 ```
-Now we start installing repositories in our catkin workspace. 
-
 Start with these commands:
 ```
 # We start in the user's home directory.
 cd && git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc-open-robotics-software && cd ihmc-open-robotics-software/ && git checkout 0-9-support-16.04
 ```
+Now we start installing repositories in our catkin workspace.
 Moving on to the Tough library dependencies.
 ```
 cd ~/catkin_ws/src
