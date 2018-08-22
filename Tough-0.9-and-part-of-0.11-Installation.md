@@ -96,6 +96,14 @@ roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 ```
 NOTE: Do not forget to have your `ROS_HOSTNAME` and `ROS_MASTER_URI` correctly set.
 
+Now we need to load the `atlas` robot model. Run this in a new terminal:
+```
+roslaunch tough_perception_bringup field_laser_assembler.launch robot_name:=atlas
+```
+Now we need to start the node that plans footsteps. Run this in a new terminal:
+```
+roslaunch tough_footstep tough_footstep.launch 
+```
 Now that we have installed and started Tough, we need to run the ROS node that actually controls the robot. Run this:
 ```
 rosrun tough_gui tough_gui 
