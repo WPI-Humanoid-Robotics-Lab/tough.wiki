@@ -1,0 +1,1 @@
+This is the start of the document to describe footstep planning.
