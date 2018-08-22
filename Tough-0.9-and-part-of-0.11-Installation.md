@@ -66,12 +66,9 @@ cd ~/catkin_ws/src
 mkdir ihmc_repos && cd ihmc_repos
 git clone https://github.com/ninja777/ihmc-ros-control.git && cd ihmc-ros-control && git checkout 0-9-support-16.04
 cd ..
-
 git clone https://github.com/ihmcrobotics/ihmc_atlas_ros.git && cd ihmc_atlas_ros/ && git checkout 0.9.0
 cd ..
-
 git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc_ros_core.git && cd ihmc_ros_core && git checkout 0.9.2
-
 cd ~/catkin_ws/
 ```
 Now for the actual Tough repository.
