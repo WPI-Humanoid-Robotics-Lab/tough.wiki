@@ -84,6 +84,13 @@ source ~/.bashrc
 source devel/setup.bash
 ```
 Now we run the script that compiles everything and runs the node that controls Tough.
+BUT WAIT, THERE'S MORE! 
+We need to `catkin_make' now that we have all of our packages in our catkin workspace. Under `~/catkin_ws` run this ever-so-sly command: (Because we only have **1** command written down below here...
+```
+cd ~/catkin_ws
+catkin_make
+```
+Now we can start the rosnode.
 ```
 roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 ```
