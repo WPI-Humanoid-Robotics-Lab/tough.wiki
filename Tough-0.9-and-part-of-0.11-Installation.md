@@ -94,6 +94,8 @@ Now we can start the rosnode.
 ```
 roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 ```
+NOTE: Do not forget to have your `ROS_HOSTNAME` and `ROS_HOSTNAME_URI` correctly set.
+
 Now that we have installed and started Tough, we need to run the ROS launch file that actually controls the robot. Run this: #TODO
 ```
 roslaunch tough_gui tough_gui.launch????????
