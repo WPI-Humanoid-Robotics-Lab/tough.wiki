@@ -96,8 +96,8 @@ roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 ```
 NOTE: Do not forget to have your `ROS_HOSTNAME` and `ROS_MASTER_URI` correctly set.
 
-Now that we have installed and started Tough, we need to run the ROS launch file that actually controls the robot. Run this: #TODO
+Now that we have installed and started Tough, we need to run the ROS launch file that actually controls the robot. Run this:
 ```
-roslaunch tough_gui tough_gui.launch????????
+rosrun tough_gui tough_gui 
 ```
 Now we have installed Tough 0.9!! If you want to use Tough 0.11, continue on to these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.11-Installation).
