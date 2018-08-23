@@ -112,7 +112,7 @@ You may notice that in order to path plan, we need to approve a path after creat
 ```
 rostopic pub /approve_footsteps std_msgs/Empty
 ```
-In all, there are 4 commands to run the Tough simulator and 1 step to approve path plans.
+In all, there are 4 commands to run the Tough simulator and 1 command to approve path plans.
 ```
 roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
 roslaunch tough_perception_bringup field_laser_assembler.launch robot_name:=atlas
