@@ -112,4 +112,4 @@ You may notice that in order to path plan, we need to approve a path after creat
 ```
 rostopic pub /approve_footsteps std_msgs/Empty
 ```
-Now we have installed Tough 0.9!! If you want to use Tough 0.11, continue on to these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.11-Installation).
+We have now covered the steps to install Tough 0.9. We have also covered how to run Tough 0.9. If you want to run Tough 0.11, continue on to these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.11-Installation).
