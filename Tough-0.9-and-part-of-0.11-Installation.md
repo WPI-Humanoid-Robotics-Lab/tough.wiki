@@ -112,4 +112,12 @@ You may notice that in order to path plan, we need to approve a path after creat
 ```
 rostopic pub /approve_footsteps std_msgs/Empty
 ```
+In all, there are 4 steps to run the Tough simulator and 1 step to approve path plans.
+```
+roslaunch ihmc_atlas_ros ihmc_atlas_scs_demo01.launch use_local_build:=true
+roslaunch tough_perception_bringup field_laser_assembler.launch robot_name:=atlas
+roslaunch tough_footstep tough_footstep.launch 
+rosrun tough_gui tough_gui 
+rostopic pub /approve_footsteps std_msgs/Empty
+```
 We have now covered the steps to install Tough 0.9. We have also covered how to run Tough 0.9. If you want to run Tough 0.11, continue on to these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.11-Installation).
