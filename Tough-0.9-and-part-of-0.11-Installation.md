@@ -104,8 +104,12 @@ Now we need to start the node that plans footsteps. Run this in a new terminal:
 ```
 roslaunch tough_footstep tough_footstep.launch 
 ```
-Now that we have installed and started Tough, we need to run the ROS node that actually gives us the ability to control the robot. Run this:
+Now that we have installed and started Tough, we need to run the ROS node that actually gives us the ability to control the robot. Run this in a new terminal:
 ```
 rosrun tough_gui tough_gui 
+```
+You may notice that in order to path plan, we need to approve a path after creating it. Run this command in another terminal to approve footstep paths:
+```
+rostopic pub /approve_footsteps std_msgs/Empty
 ```
 Now we have installed Tough 0.9!! If you want to use Tough 0.11, continue on to these [instructions](https://github.com/WPI-Humanoid-Robotics-Lab/tough/wiki/Tough-0.11-Installation).
