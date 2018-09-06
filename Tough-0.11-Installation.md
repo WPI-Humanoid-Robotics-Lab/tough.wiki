@@ -7,6 +7,14 @@ cd ~/catkin_ws/src/tough/
 git checkout kinetic-0.11
 ```
 
+We had to run 
+
+```
+./gradlew --info
+```
+
+At one point to get the cache cleared and load properly.
+
 # TO FINISH LATER
 https://github.com/vcstools/vcstools
 
