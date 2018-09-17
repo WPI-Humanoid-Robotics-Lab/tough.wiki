@@ -3,7 +3,7 @@
 
 Similar to the installation of 0.9, we are assuming that the catkin workspace catkin_ws/is located under the home directory ~/.
 
-If the TOUGH 0.9 is already installed, then directly jump to [upgrade section](#upgrading)
+## If the TOUGH 0.9 is already installed, then directly jump to [upgrade section](#upgrading)
 
 First, we need to do a bunch of apt-get installations.
 
