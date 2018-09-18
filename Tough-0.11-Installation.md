@@ -141,23 +141,20 @@ At one point to get the cache cleared and load properly.
 ## TO FINISH LATER
 https://github.com/vcstools/vcstools
 
-
-
-
-
-
-
 When you are moving to 0.11, do this:
-
+```bash
 sudo apt-get install python3-vcstools
-
 rosdep update
+```
 
 run the vcstools atlas_ws_0.11.conf file right under the directory that is the catkin workspace.
-you run it by running this command: rosdep install --from-paths src --ignore-src -r -y
+you run it by running this command: 
+```bash
+rosdep install --from-paths src --ignore-src -r -y
+```
 
 This is the atlas_ws_0.11.conf file (Note that the spaces and tabs matter):
-
+```yaml
 repositories:
  ## Depends on:
    tough:
@@ -192,33 +189,30 @@ repositories:
        type: git
        url: https://github.com/WPI-Humanoid-Robotics-Lab/tough_moveit_configs.git
        version: master
-
+```
 
 
 
 Run 
-
+```bash
 rosdep update
+```
 
 again after getting all of these dependencies
-
-Then, in nothre               terminal, ru nrrrrr
-
+in another terminal, run gui:
+```bash
 rosrun tough_gui tough_gui
+```
 
-This controls the robot
+run the perception nodes:
 
+```bash
+roslaunch tough_perception_bringup field_laser_assembler.launch robot_name:=atlas
+```
 
-THis line below:
-
-`roslaunch tough_perception_bringup field_laser_assembler.launch robot_name:=atlas`
-
-THis brings up the robot in the tough_gui without multisense
-
-
-
-
-
+This brings up the robot in the tough_gui without multisense
 
 unset the 2 ros uri and hostname variables
+```bash
 source devel/setup.bash
+```
