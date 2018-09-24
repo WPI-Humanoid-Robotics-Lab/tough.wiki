@@ -100,6 +100,7 @@ sudo vcs import < ~/atlas_workspace/atlas_ws_0.11.yaml
 
 Then we need to change ownership of the packages to user
 ```
+cd ~/catkin_ws
 sudo chown -R username:username src/   # Enter your username
 ```
 
