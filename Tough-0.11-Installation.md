@@ -55,7 +55,7 @@ We need to make sure that the `~/.bashrc` has the `JAVA_HOME` variable set as we
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 export IHMC_SOURCE_LOCATION=~/repository-group/ihmc-open-robotics-software
 ```
-Notice the folder `~/repository-group`. This is going to hold all of the IHMC repos. The WPI repos will go in the catkin workspace `~/catkin_ws`. We are separating the organization dependencies because things will go south if we don't.
+Notice the folder `~/repository-group`. This is going to hold all of the IHMC repos. The WPI repos will go in the catkin workspace `~/catkin_ws`. **You can change this folder.** (If changed, change the name accordingly throughout the wiki.) We are separating the organization dependencies because things will go south if we don't.
 Start with these commands:
 - We start in the user's home directory.
 ```bash
@@ -115,7 +115,7 @@ Navigate to the workspace ( cd ~/workspace )
 ```bash
 catkin config --init --mkdirs  
 cd src  
-sudo vcs import < ~/atlas_workspace/repos.yaml  
+sudo vcs import < ~/atlas_workspace/atlas_ws_0.11.yaml  
 ```
   
   
@@ -137,82 +137,3 @@ We had to run
 ```
 
 At one point to get the cache cleared and load properly.
-
-## TO FINISH LATER
-https://github.com/vcstools/vcstools
-
-When you are moving to 0.11, do this:
-```bash
-sudo apt-get install python3-vcstools
-rosdep update
-```
-
-run the vcstools atlas_ws_0.11.conf file right under the directory that is the catkin workspace.
-you run it by running this command: 
-```bash
-rosdep install --from-paths src --ignore-src -r -y
-```
-
-This is the atlas_ws_0.11.conf file (Note that the spaces and tabs matter):
-```yaml
-repositories:
- ## Depends on:
-   tough:
-       type: git
-       url: https://github.com/WPI-Humanoid-Robotics-Lab/tough.git
-       version: kinetic-0.11.0
-       
- #Depends on:
-   ihmc_repos/ihmc_ros_core:
-       type: git
-       url: https://github.com/WPI-Humanoid-Robotics-Lab/ihmc_ros_core.git
-       version: open-robotics-0.11.0-release
- #Depends on:
-   ihmc_repos/ihmc_ros_control:
-       type: git
-       url: https://github.com/WPI-Humanoid-Robotics-Lab/ihmc-ros-control.git
-       version: open-robotics-0.11.0-release
- #Depends on:
-   ihmc_repos/ihmc_atlas_ros:
-       type: git
-       url: https://github.com/WPI-Humanoid-Robotics-Lab/ihmc_atlas_ros.git
-       version: open-robotics-0.11.0-release
- 
- #Depends on:
-   ihmc_repos/ihmc_valkyrie_ros:
-       type: git
-       url: https://github.com/ihmcrobotics/ihmc_valkyrie_ros.git
-       version: develop
-       
- #Depends on:
-   tough_moveit_configs:
-       type: git
-       url: https://github.com/WPI-Humanoid-Robotics-Lab/tough_moveit_configs.git
-       version: master
-```
-
-
-
-Run 
-```bash
-rosdep update
-```
-
-again after getting all of these dependencies
-in another terminal, run gui:
-```bash
-rosrun tough_gui tough_gui
-```
-
-run the perception nodes:
-
-```bash
-roslaunch tough_perception_bringup field_laser_assembler.launch robot_name:=atlas
-```
-
-This brings up the robot in the tough_gui without multisense
-
-unset the 2 ros uri and hostname variables
-```bash
-source devel/setup.bash
-```
