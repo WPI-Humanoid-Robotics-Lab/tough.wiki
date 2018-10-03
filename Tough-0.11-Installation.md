@@ -92,7 +92,7 @@ As the needed files are placed in the directory, proceed with the configuration 
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'  
 sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116  
 sudo apt-get update  
-sudo apt-get install python3-vcstool  
+sudo apt-get install python-vcstool  
 ```
 For autocomplete with vcstool, append this to the ~/.bashrc file:  
 ```bash
