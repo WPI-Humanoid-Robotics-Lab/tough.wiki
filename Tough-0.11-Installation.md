@@ -115,7 +115,9 @@ Navigate to the workspace ( cd ~/workspace )
 ```bash
 catkin config --init --mkdirs  
 cd src  
-sudo vcs import < ~/atlas_workspace/atlas_ws_0.11.yaml  
+vcs import < ~/atlas_workspace/atlas_ws_0.11.yaml 
+rosdep install --from-paths src --ignore-src -r -y
+catkin_make 
 ```
   
   
