@@ -56,9 +56,9 @@ int main(int argc, char **argv)
 ```
 Now we can call the controlChest function to move the chest in required orientation 
 ```cpp
-float roll = 0.0f;
-float pitch = 10.0f;
-float yaw = 30.0f;
+float roll = 0.0f * M_PI/180.0; // convert angles into radians before sending it to the robot
+float pitch = 10.0f * M_PI/180.0;
+float yaw = 30.0f * M_PI/180.0;
 float duration = 5.0f; 
 
 // change the chest orientation. This is a non-blocking call.
@@ -78,16 +78,16 @@ int main(int argc, char **argv)
 
     // Create an object of ChestControlInterface
     ChestControlInterface chestTraj(nh);
-    float roll = 0;
-    float pitch = 10;
-    float yaw = 30;
+    float roll = 0 * M_PI/180.0;
+    float pitch = 10 * M_PI/180.0;
+    float yaw = 30 * M_PI/180.0;
     float duration = 5.0f; 
 
     // change the chest orientation. This is a non-blocking call.
     chestTraj.controlChest(roll, pitch, yaw, duration);
 
     // wait for the robot to move
-    ros::Duration(2).sleep();
+    ros::Duration(duration).sleep();
     ROS_INFO("Motion finished");
     return 0;
 }
