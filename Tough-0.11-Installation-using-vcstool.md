@@ -2,7 +2,7 @@
 ## Dependencies
 1. We first need to install some dependencies
 ```bash
-sudo apt-get install ros-kinetic-controller-interface ros-kinetic-effort-controllers  ros-kinetic-footstep-planner ros-kinetic-humanoid-* ros-kinetic-multisense-* ros-kinetic-robot-self-filter ros-kinetic-trac-ik-* ros-kinetic-moveit-* ros-kinetic-moveit-ros-* ros-kinetic-laser-assembler
+sudo apt-get install ros-kinetic-controller-interface ros-kinetic-effort-controllers  ros-kinetic-footstep-planner ros-kinetic-humanoid-* ros-kinetic-multisense-* ros-kinetic-robot-self-filter ros-kinetic-trac-ik-* ros-kinetic-moveit-* ros-kinetic-moveit-ros-* ros-kinetic-laser-assembler ros-kinetic-fiducials
 ```
 2. Install Java 8. [original source](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 ```bash
@@ -22,6 +22,7 @@ javac 1.8.0_181 # Output should be some version of java. It can be different tha
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 export IHMC_SOURCE_LOCATION=~/repository-group/ihmc-open-robotics-software
 ```
+5. Install fiducials pach
 >Notice the folder `~/repository-group`. This is going to hold all of the IHMC repos. The WPI repos will go in the catkin workspace `~/catkin_ws`.
 5. Download IHMC Open robotics software. It is preferable to use the paths as given here. If this path changes, ~/.bashrc needs to be updated as well.
 ```bash
