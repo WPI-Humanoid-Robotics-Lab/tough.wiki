@@ -27,8 +27,8 @@ export IHMC_SOURCE_LOCATION=~/repository-group/ihmc-open-robotics-software
 5. Download IHMC Open robotics software. It is preferable to use the paths as given here. If this path changes, ~/.bashrc needs to be updated as well.
 ```bash
 # We start in the user's home directory.
-cd && git clone https://github.com/ihmcrobotics/repository-group.git
-cd repository-group
+cd && git clone https://github.com/ihmcrobotics/repository-group.git 
+cd repository-group && git checkout 0.11.0
 git clone https://github.com/WPI-Humanoid-Robotics-Lab/ihmc-open-robotics-software --branch 0.11.0-warner --single-branch
 ```
 
