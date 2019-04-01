@@ -22,7 +22,7 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 export IHMC_SOURCE_LOCATION=~/repository-group/ihmc-open-robotics-software
 ```
 
->Notice the folder `~/repository-group`. This is going to hold all of the IHMC repos. The WPI repos will go in the catkin workspace `~/catkin_ws`.
+>Notice the folder `~/repository-group`. This is going to hold all of the low-level controller java code. All ros related repos will go in the catkin workspace `~/catkin_ws`.
 5. Download IHMC Open robotics software. It is preferable to use the paths as given here. If this path changes, ~/.bashrc needs to be updated as well.
 ```bash
 # We start in the user's home directory.
