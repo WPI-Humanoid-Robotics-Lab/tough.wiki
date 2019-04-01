@@ -21,7 +21,7 @@ javac -version
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 export IHMC_SOURCE_LOCATION=~/repository-group/ihmc-open-robotics-software
 ```
-5. Install fiducials pach
+
 >Notice the folder `~/repository-group`. This is going to hold all of the IHMC repos. The WPI repos will go in the catkin workspace `~/catkin_ws`.
 5. Download IHMC Open robotics software. It is preferable to use the paths as given here. If this path changes, ~/.bashrc needs to be updated as well.
 ```bash
