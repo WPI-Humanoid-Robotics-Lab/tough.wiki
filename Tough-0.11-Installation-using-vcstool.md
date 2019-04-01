@@ -13,8 +13,7 @@ sudo apt install oracle-java8-installer oracle-java8-set-default
 3. Now we check the installation:
 ```bash
 javac -version
-
-javac 1.8.0_181 # Output should be some version of java. It can be different than 1.8
+# Output should be some version of java.
  
 ```
 4. Modify `~/.bashrc` file to include `JAVA_HOME` and `IHMC_SOURCE_LOCATION` variable. Add these to the end of your `~/.bashrc`. We will download ihmc source in following steps.
