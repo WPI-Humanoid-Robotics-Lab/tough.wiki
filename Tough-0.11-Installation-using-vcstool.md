@@ -4,7 +4,7 @@
 ```bash
 sudo apt-get install ros-kinetic-controller-interface ros-kinetic-effort-controllers  ros-kinetic-footstep-planner ros-kinetic-humanoid-* ros-kinetic-multisense-* ros-kinetic-robot-self-filter ros-kinetic-trac-ik-* ros-kinetic-moveit-* ros-kinetic-moveit-ros-* ros-kinetic-laser-assembler ros-kinetic-fiducials
 ```
-2. Install OepnJDK 8ppa.html)
+2. Install OepnJDK 8
 ```bash
 sudo apt update
 sudo apt install openjdk-8-jdk openjfx
