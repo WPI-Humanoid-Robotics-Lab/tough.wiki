@@ -4,11 +4,10 @@
 ```bash
 sudo apt-get install ros-kinetic-controller-interface ros-kinetic-effort-controllers  ros-kinetic-footstep-planner ros-kinetic-humanoid-* ros-kinetic-multisense-* ros-kinetic-robot-self-filter ros-kinetic-trac-ik-* ros-kinetic-moveit-* ros-kinetic-moveit-ros-* ros-kinetic-laser-assembler ros-kinetic-fiducials
 ```
-2. Install Java 8. [original source](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+2. Install OepnJDK 8ppa.html)
 ```bash
-sudo add-apt-repository ppa:webupd8team/java
 sudo apt update
-sudo apt install oracle-java8-installer oracle-java8-set-default
+sudo apt install openjdk-8-jdk openjfx
 ```
 3. Now we check the installation:
 ```bash
@@ -18,7 +17,7 @@ javac -version
 ```
 4. Modify `~/.bashrc` file to include `JAVA_HOME` and `IHMC_SOURCE_LOCATION` variable. Add these to the end of your `~/.bashrc`. We will download ihmc source in following steps.
 ```bash
-export JAVA_HOME=/usr/lib/jvm/java-8-oracle
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/
 export IHMC_SOURCE_LOCATION=~/repository-group/ihmc-open-robotics-software
 ```
 
