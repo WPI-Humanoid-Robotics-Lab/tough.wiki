@@ -47,7 +47,7 @@ cd .. && catkin_make
 2. Source the ros packages, this can be added to ~/.bashrc
 
 ```bash
-source devel/setup.bash
+source ~/catkin_ws/devel/setup.bash
 ```
 3. We can start the simulation that compiles everything when it runs for the first time. It will take about 10-15 minutes in the run. Later runs would be faster 
 ```bash
